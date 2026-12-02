@@ -18,7 +18,7 @@
  * autorizar, e publicar como app da Web (executar como: eu; acesso: qualquer pessoa).
  */
 
-var CASOS_FILE_ID = '1qfAmSk0OAE6SkXV77gHZqszpjj73smJv';
+var CASOS_FILE_ID = '1yFmVkJou2fM3PHS1NzvWaM-L3apQMK3A';
 var EMAIL_PROFESSOR = 'araujofamilia@gmail.com';
 var EMAIL_COPIA = 'artur.araujo@puc-campinas.edu.br,artur.araujo@campinas.sp.gov.br';
 var FOLGA_ENTREGA_MS = 2 * 60 * 1000;   // tolerância de rede depois do fim do tempo
